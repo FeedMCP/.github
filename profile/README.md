@@ -1,10 +1,10 @@
 # FeedMCP — 社交与内容公开数据 MCP Server & 统一 REST API
 
-**一套 API Key + 统一 JSON 结构，接入小红书（含蒲公英）、抖音（含星图与巨量算数）、微信公众号/视频号/搜一搜、微博、B站、知乎、快手及 TikTok、YouTube、X、Instagram、Reddit、LinkedIn、Meta/Google 广告库等 21 个平台 193 个公开数据接口。**
+**一套 API Key + 统一 JSON 结构，接入小红书（含蒲公英）、抖音（含星图与巨量算数）、微信公众号/视频号/搜一搜、微博、B站、知乎、快手及 TikTok、YouTube、X、Instagram、Reddit、LinkedIn、Meta/Google 广告库等 21 个平台 190+ 个公开数据接口。**
 
 - 🌐 官网与中文文档：[feedmcp.com/zh](https://feedmcp.com/zh/?utm_source=github-org) · [English Docs](https://feedmcp.com/?utm_source=github-org)
 - 🔑 免费试用：[获取 API Key（邮箱注册即送 $0.10 试用额度，无需绑卡）](https://feedmcp.com/console/keys/?utm_source=github-org)
-- ⚡ 远程 MCP 端点：`https://api.feedmcp.com/mcp`（Streamable HTTP · 支持 OAuth 2.1 DCR & Bearer Key · 按次付费 `$0.0003` 起，失败不收费）
+- ⚡ 远程 MCP 端点：`https://api.feedmcp.com/mcp`（Streamable HTTP · 支持 OAuth 2.1 DCR & Bearer Key · 按次付费 `$0.003` 起，失败不收费）
 
 ---
 
@@ -21,8 +21,8 @@
 | **[FeedMCP/feedmcp-mcp](https://github.com/FeedMCP/feedmcp-mcp)** | Claude Desktop / Cursor / Cherry Studio / Cline / Gemini CLI | 零依赖本地 stdio MCP 桥接（`npx -y @feedmcp/mcp`） |
 | **[FeedMCP/codex-feedmcp](https://github.com/FeedMCP/codex-feedmcp)** | OpenAI Codex | 官方规范 Codex 插件（`.codex-plugin` + `.mcp.json` + 数据技能） |
 | **[FeedMCP/langchain-feedmcp](https://github.com/FeedMCP/langchain-feedmcp)** | LangChain / LangGraph | Python Agent 工具包（`FeedMCPToolkit`，内置 `X-Max-Price` 预算保护） |
-| **[FeedMCP/n8n-nodes-feedmcp](https://github.com/FeedMCP/n8n-nodes-feedmcp)** | n8n | 自动化工作流社区节点，覆盖全平台高频操作与全部 193 个接口 |
-| **[FeedMCP/dify-plugin-feedmcp](https://github.com/FeedMCP/dify-plugin-feedmcp)** | Dify 1.0+ | 17 个高频开箱即用工具 + 全部 193 个接口通用调用 |
+| **[FeedMCP/n8n-nodes-feedmcp](https://github.com/FeedMCP/n8n-nodes-feedmcp)** | n8n | 自动化工作流社区节点，覆盖全平台高频操作与全部 190+ 个接口 |
+| **[FeedMCP/dify-plugin-feedmcp](https://github.com/FeedMCP/dify-plugin-feedmcp)** | Dify 1.0+ | 17 个高频开箱即用工具 + 全部 190+ 个接口通用调用 |
 
 ## 垂直开源工具与 Agent Skills
 
